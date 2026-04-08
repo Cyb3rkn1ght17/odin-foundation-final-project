@@ -1,4 +1,136 @@
 *{
     padding: 0; 
     margin: 0;
+    /* box-sizing: border-box; */
+}
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 26px;
+    background: rgb(53, 21, 21);
+}
+.calcContainer{
+    display: flex;
+    border-radius: 12px;
+    padding: 15px;
+    /* min-height: 50vh; */
+    gap: 2px;
+    /* max-width: 70vh; */
+    justify-content: center;
+    /* align-items: center; */
+    padding-top: 17px;
+    flex-direction: column;
+    background-color: cyan ;
+    border: 2px solid rgb(82, 78, 69);
+
+}
+.output-clear-section{
+    background-color: rgb(249, 251, 252);
+    width: 150px;
+    border-radius: 7px;
+    display: flex;
+    align-items: end;
+    text-align: end;
+    flex-direction: column;
+    padding: 7px;
+    border: 1px solid rgb(99, 82, 82);
+    
+}
+.pad{
+    display: flex;
+    gap: 4px;
+    font: 23px;
+}
+
+
+.num {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    justify-content: center;
+    border: 2px solid white;
+    width: 34px;
+    height: 34px;
+    gap: 2px;
+    border: 0;
+    border-radius: 10px;
+
+}
+
+.num:hover{
+    background: rgb(53, 21, 21);
+    color: white
+}
+
+.clear{
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    justify-content: center;
+    border: 2px solid white;
+    background-color: rgb(53, 21, 21);
+    width: 34px;
+    height: 34px;
+    gap: 2px;
+    color: white;
+    border: 0;
+    border-radius: 10px;
+}
+.clear:hover{
+    background: rgb(241, 220, 220);
+    color: black;
+}
+
+.pads{
+    display: flex;
+    gap: 4px;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.operators {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    /* justify-content: center; */
+    gap: 4px;
+
+}
+
+.ops{
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    justify-content: center;
+    border: 0.5px solid rgb(255, 255, 255);
+    width: 34px;
+    height: 34px;
+    gap: 2px;
+    background: rgb(141, 141, 9) ;
+    border-radius: 10px;
+}
+
+.ops:hover{
+    background: rgb(53, 22, 22);
+    color: white;
+}
+.footer{
+    margin-top: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 10px;
+    color: white;
+    background: rgb(33, 33, 34); 
+}
+
+
+.pads-and-operators{
+    display: flex;
+    padding-top: 4px;
+    gap: 2px;
+    align-items: center;
+    justify-content: center;
 }

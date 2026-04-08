@@ -5,11 +5,57 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Calculator</title>
     <script src="script.js" defer></script>
-
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="con">
-        
+    <div class="calcContainer">
+        <div class="output-clear-section">
+            <div class="previous"></div>
+            <div class="current-val">0</div>
+        </div>
+
+        <!-- Wrap pads + operators together -->
+        <div class="pads-and-operators">
+            <div class="pads">
+                <div class="pad">
+                    <button class="clear">CE</button>
+                    <button class="num">n!</button>
+                    <button class="num">%</button>
+                </div>
+                <div class="pad">
+                    <button class="num">^</button>
+                    <button class="num">n!</button>
+                    <button class="num">%</button>
+                </div>
+                <div class="pad">
+                    <!-- empty row -->
+                </div>
+                <div class="pad">
+                    <button class="num">4</button>
+                    <button class="num">5</button>
+                    <button class="num">6</button>
+                </div>
+                <div class="pad">
+                    <button class="num">1</button>
+                    <button class="num">2</button>
+                    <button class="num">3</button>
+                </div>
+                <div class="pad">
+                    <button class="num">0</button>
+                    <button class="num">.</button>
+                    <button class="num">+/-</button>
+                </div>
+            </div>
+
+            <div class="operators">
+                <button class="ops">÷</button>
+                <button class="ops">x</button>
+                <button class="ops">-</button>
+                <button class="ops">+</button>
+                <button class="ops">=</button>
+            </div>
+        </div>
     </div>
+    <div class="footer">paulscreat&copy;calc2026</div>
 </body>
 </html>
