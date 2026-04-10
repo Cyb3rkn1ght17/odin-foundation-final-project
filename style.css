@@ -8,6 +8,7 @@ body{
     flex-direction: column;
     align-items: center;
     padding: 26px;
+
     background: rgb(53, 21, 21);
 }
 .calcContainer{
@@ -21,13 +22,13 @@ body{
     /* align-items: center; */
     padding-top: 17px;
     flex-direction: column;
-    background-color: cyan ;
+    background-color: rgb(41, 230, 230) ;
     border: 2px solid rgb(82, 78, 69);
 
 }
 .output-clear-section{
     background-color: rgb(249, 251, 252);
-    width: 150px;
+    width: 130px;
     border-radius: 7px;
     display: flex;
     align-items: end;
@@ -117,13 +118,17 @@ body{
     color: white;
 }
 .footer{
-    margin-top: 12px;
     display: flex;
+    bottom: 0; 
+    left: 0;
+    padding: 5px;
+    width: 100%;
+    position: fixed;
     align-items: center;
     justify-content: center;
     font-size: 10px;
     color: white;
-    background: rgb(33, 33, 34); 
+    background: rgb(21, 21, 22); 
 }
 
 
@@ -132,5 +137,32 @@ body{
     padding-top: 4px;
     gap: 2px;
     align-items: center;
+    justify-content: space-between
+}
+
+
+
+.output{
+    display: flex;
+    align-items: center;
     justify-content: center;
+    text-align: end;
+    height: 15px;
+    font-weight: 99;
+    padding: 6px;
+    color:black;
+    border-radius: 10px;
+    border: 1px solid rgb(153, 39, 39);
+}
+
+.cal{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.num.active{
+    background-color: #ffffff;
+    color: #f69906
 }

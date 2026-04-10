@@ -9,52 +9,58 @@
 </head>
 <body>
     <div class="calcContainer">
-        <div class="output-clear-section">
-            <div class="previous"></div>
-            <div class="current-val">0</div>
+        <div>
+            <!-- Fix #6: removed stray quote from id -->
+            <input type="text" disabled class="output" id="out" value="0"/>
         </div>
 
-        <!-- Wrap pads + operators together -->
-        <div class="pads-and-operators">
-            <div class="pads">
-                <div class="pad">
-                    <button class="clear">CE</button>
-                    <button class="num">n!</button>
-                    <button class="num">%</button>
+        <form class="cal" id="calcForm">
+            <div class="pads-and-operators">
+                <div class="pads">
+                    <div class="pad">
+                        <button data-type="clear" value="clear" class="clear">AC</button>
+                        <button data-type="operator" value="!" class="num">n!</button>
+                        <!-- Fix #4: added data-type -->
+                        <button data-type="operator" value="%" class="num">%</button>
+                    </div>
+                    <div class="pad">
+                        <!-- empty row -->
+                    </div>
+                    <div class="pad">
+                        <button data-type="operand" value="7" class="num">7</button>
+                        <button data-type="operand" value="8" class="num">8</button>
+                        <!-- Fix #1: data--type → data-type -->
+                        <button data-type="operand" value="9" class="num">9</button>
+                    </div>
+                    <div class="pad">
+                        <button data-type="operand" value="4" class="num">4</button>
+                        <button data-type="operand" value="5" class="num">5</button>
+                        <button data-type="operand" value="6" class="num">6</button>
+                    </div>
+                    <div class="pad">
+                        <button data-type="operand" value="1" class="num">1</button>
+                        <button data-type="operand" value="2" class="num">2</button>
+                        <button data-type="operand" value="3" class="num">3</button>
+                    </div>
+                    <div class="pad">
+                        <button data-type="operand" value="0" class="num">0</button>
+                        <button data-type="operand" value="." class="num">.</button>
+                        <button data-type="operator" value="invert" class="num">+/-</button>
+                    </div>
                 </div>
-                <div class="pad">
-                    <button class="num">^</button>
-                    <button class="num">n!</button>
-                    <button class="num">%</button>
-                </div>
-                <div class="pad">
-                    <!-- empty row -->
-                </div>
-                <div class="pad">
-                    <button class="num">4</button>
-                    <button class="num">5</button>
-                    <button class="num">6</button>
-                </div>
-                <div class="pad">
-                    <button class="num">1</button>
-                    <button class="num">2</button>
-                    <button class="num">3</button>
-                </div>
-                <div class="pad">
-                    <button class="num">0</button>
-                    <button class="num">.</button>
-                    <button class="num">+/-</button>
-                </div>
-            </div>
 
-            <div class="operators">
-                <button class="ops">÷</button>
-                <button class="ops">x</button>
-                <button class="ops">-</button>
-                <button class="ops">+</button>
-                <button class="ops">=</button>
+                <div class="operators">
+                    <button data-type="operator" value="/" class="ops">/</button>
+                    <button data-type="operator" value="*" class="ops">x</button>
+                    <button data-type="operator" value="-" class="ops">-</button>
+                    <!-- Fix #2: operaytor → operator -->
+                    <button data-type="operator" value="+" class="ops">+</button>
+                    <!-- Fix #3: added data-type and value -->
+                    <button data-type="operator" value="=" class="ops equality">=</button>
+                </div>
             </div>
-        </div>
+        </form>
+        <!-- Fix #5: removed the stray </div> that was here before </form> -->
     </div>
     <div class="footer">paulscreat&copy;calc2026</div>
 </body>
